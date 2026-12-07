@@ -1,0 +1,66 @@
+﻿<Window x:Class="szkola.MainWindow"
+        Background="#e5e5e5"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:szkola"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="427" Width="447">
+        
+    <Grid Margin="0,0,10,-6">
+        <Button 
+            Content="SORTUJ" 
+            HorizontalAlignment="Left" 
+            Margin="10,345,0,0" 
+            VerticalAlignment="Top" 
+            Height="26" Width="410" 
+            Click="Button_Click"
+            BorderThickness="0"
+            Background="#fca311"
+            Foreground="#14213d"
+            FontFamily="Consolas"
+            FontWeight="Bold"
+            FontSize="15"
+            />
+
+        <ComboBox 
+            x:Name="cbKlasy" 
+            HorizontalAlignment="Left" 
+            Margin="54,14,0,0" 
+            VerticalAlignment="Top" 
+            Width="120"
+            Background="#fca311"/>
+
+        <Label 
+            Content="Klasy:" 
+            HorizontalAlignment="Left" 
+            Margin="10,10,0,0" 
+            FontFamily="Consolas"
+            FontWeight="Bold"
+            VerticalAlignment="Top"/>
+        <DataGrid 
+            x:Name="dgUczniowie" 
+            HorizontalAlignment="Left" 
+            Height="299" Margin="10,41,0,0" 
+            VerticalAlignment="Top" 
+            Width="410" 
+            d:ItemsSource="{d:SampleData ItemCount=5}"
+            BorderThickness="0"
+            FontFamily="Consolas"
+            Background="#e5e5e5"
+            />
+        
+        <Button 
+            Content="POKAŻ" 
+            HorizontalAlignment="Left" 
+            Margin="179,16,0,0" 
+            VerticalAlignment="Top" 
+            Width="241" 
+            Click="Button_Click_1"
+            BorderThickness="0"
+            FontWeight="Bold"
+            Background="#fca311"
+            Foreground="#14213d"/>
+    </Grid>
+</Window>
